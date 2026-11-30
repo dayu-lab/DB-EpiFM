@@ -1,0 +1,721 @@
+dataset,model,metric,seed,score
+TUAB,EEGNet,Balanced Accuracy,3407,76.52
+TUAB,EEGNet,Balanced Accuracy,3410,76.08
+TUAB,EEGNet,Balanced Accuracy,3413,76.26
+TUAB,EEGNet,Balanced Accuracy,3416,76.22
+TUAB,EEGNet,Balanced Accuracy,3419,76.59
+TUAB,EEGNet,Balanced Accuracy,3422,76.55
+TUAB,EEGNet,Balanced Accuracy,2024,76.70
+TUAB,EEGNet,Balanced Accuracy,2025,76.12
+TUAB,EEGNet,Balanced Accuracy,2026,76.36
+TUAB,EEGNet,Balanced Accuracy,2027,76.08
+TUAB,EEGNet,AUC-PR,3407,82.75
+TUAB,EEGNet,AUC-PR,3410,82.99
+TUAB,EEGNet,AUC-PR,3413,82.58
+TUAB,EEGNet,AUC-PR,3416,82.73
+TUAB,EEGNet,AUC-PR,3419,83.12
+TUAB,EEGNet,AUC-PR,3422,83.03
+TUAB,EEGNet,AUC-PR,2024,82.75
+TUAB,EEGNet,AUC-PR,2025,83.07
+TUAB,EEGNet,AUC-PR,2026,83.26
+TUAB,EEGNet,AUC-PR,2027,82.57
+TUAB,EEGNet,AUROC,3407,84.31
+TUAB,EEGNet,AUROC,3410,84.24
+TUAB,EEGNet,AUROC,3413,84.02
+TUAB,EEGNet,AUROC,3416,83.91
+TUAB,EEGNet,AUROC,3419,84.40
+TUAB,EEGNet,AUROC,3422,84.02
+TUAB,EEGNet,AUROC,2024,83.87
+TUAB,EEGNet,AUROC,2025,83.87
+TUAB,EEGNet,AUROC,2026,84.34
+TUAB,EEGNet,AUROC,2027,84.18
+TUAB,ST-Transformer,Balanced Accuracy,3407,79.80
+TUAB,ST-Transformer,Balanced Accuracy,3410,79.77
+TUAB,ST-Transformer,Balanced Accuracy,3413,79.68
+TUAB,ST-Transformer,Balanced Accuracy,3416,79.88
+TUAB,ST-Transformer,Balanced Accuracy,3419,79.60
+TUAB,ST-Transformer,Balanced Accuracy,3422,79.68
+TUAB,ST-Transformer,Balanced Accuracy,2024,79.81
+TUAB,ST-Transformer,Balanced Accuracy,2025,79.71
+TUAB,ST-Transformer,Balanced Accuracy,2026,79.83
+TUAB,ST-Transformer,Balanced Accuracy,2027,79.70
+TUAB,ST-Transformer,AUC-PR,3407,85.32
+TUAB,ST-Transformer,AUC-PR,3410,84.97
+TUAB,ST-Transformer,AUC-PR,3413,85.07
+TUAB,ST-Transformer,AUC-PR,3416,85.10
+TUAB,ST-Transformer,AUC-PR,3419,84.99
+TUAB,ST-Transformer,AUC-PR,3422,85.07
+TUAB,ST-Transformer,AUC-PR,2024,85.00
+TUAB,ST-Transformer,AUC-PR,2025,85.09
+TUAB,ST-Transformer,AUC-PR,2026,85.28
+TUAB,ST-Transformer,AUC-PR,2027,85.14
+TUAB,ST-Transformer,AUROC,3407,87.02
+TUAB,ST-Transformer,AUROC,3410,86.96
+TUAB,ST-Transformer,AUROC,3413,86.98
+TUAB,ST-Transformer,AUROC,3416,87.24
+TUAB,ST-Transformer,AUROC,3419,87.13
+TUAB,ST-Transformer,AUROC,3422,87.11
+TUAB,ST-Transformer,AUROC,2024,86.95
+TUAB,ST-Transformer,AUROC,2025,87.16
+TUAB,ST-Transformer,AUROC,2026,86.94
+TUAB,ST-Transformer,AUROC,2027,87.02
+TUAB,BIOT,Balanced Accuracy,3407,80.15
+TUAB,BIOT,Balanced Accuracy,3410,79.75
+TUAB,BIOT,Balanced Accuracy,3413,79.65
+TUAB,BIOT,Balanced Accuracy,3416,79.80
+TUAB,BIOT,Balanced Accuracy,3419,79.98
+TUAB,BIOT,Balanced Accuracy,3422,79.90
+TUAB,BIOT,Balanced Accuracy,2024,79.28
+TUAB,BIOT,Balanced Accuracy,2025,79.06
+TUAB,BIOT,Balanced Accuracy,2026,79.38
+TUAB,BIOT,Balanced Accuracy,2027,79.33
+TUAB,BIOT,AUC-PR,3407,87.79
+TUAB,BIOT,AUC-PR,3410,88.12
+TUAB,BIOT,AUC-PR,3413,88.09
+TUAB,BIOT,AUC-PR,3416,87.83
+TUAB,BIOT,AUC-PR,3419,87.99
+TUAB,BIOT,AUC-PR,3422,87.87
+TUAB,BIOT,AUC-PR,2024,88.11
+TUAB,BIOT,AUC-PR,2025,87.90
+TUAB,BIOT,AUC-PR,2026,87.81
+TUAB,BIOT,AUC-PR,2027,87.80
+TUAB,BIOT,AUROC,3407,88.20
+TUAB,BIOT,AUROC,3410,87.95
+TUAB,BIOT,AUROC,3413,88.22
+TUAB,BIOT,AUROC,3416,88.49
+TUAB,BIOT,AUROC,3419,88.06
+TUAB,BIOT,AUROC,3422,87.91
+TUAB,BIOT,AUROC,2024,88.58
+TUAB,BIOT,AUROC,2025,88.16
+TUAB,BIOT,AUROC,2026,87.80
+TUAB,BIOT,AUROC,2027,87.76
+TUAB,EEGPT,Balanced Accuracy,3407,80.60
+TUAB,EEGPT,Balanced Accuracy,3410,80.91
+TUAB,EEGPT,Balanced Accuracy,3413,81.01
+TUAB,EEGPT,Balanced Accuracy,3416,80.78
+TUAB,EEGPT,Balanced Accuracy,3419,80.57
+TUAB,EEGPT,Balanced Accuracy,3422,80.76
+TUAB,EEGPT,Balanced Accuracy,2024,81.13
+TUAB,EEGPT,Balanced Accuracy,2025,80.85
+TUAB,EEGPT,Balanced Accuracy,2026,81.11
+TUAB,EEGPT,Balanced Accuracy,2027,81.05
+TUAB,EEGPT,AUC-PR,3407,88.10
+TUAB,EEGPT,AUC-PR,3410,88.30
+TUAB,EEGPT,AUC-PR,3413,88.29
+TUAB,EEGPT,AUC-PR,3416,88.23
+TUAB,EEGPT,AUC-PR,3419,88.11
+TUAB,EEGPT,AUC-PR,3422,88.27
+TUAB,EEGPT,AUC-PR,2024,88.05
+TUAB,EEGPT,AUC-PR,2025,88.18
+TUAB,EEGPT,AUC-PR,2026,88.19
+TUAB,EEGPT,AUC-PR,2027,88.40
+TUAB,EEGPT,AUROC,3407,89.72
+TUAB,EEGPT,AUROC,3410,89.10
+TUAB,EEGPT,AUROC,3413,89.34
+TUAB,EEGPT,AUROC,3416,89.02
+TUAB,EEGPT,AUROC,3419,89.75
+TUAB,EEGPT,AUROC,3422,89.71
+TUAB,EEGPT,AUROC,2024,89.14
+TUAB,EEGPT,AUROC,2025,89.48
+TUAB,EEGPT,AUROC,2026,89.45
+TUAB,EEGPT,AUROC,2027,88.99
+TUAB,LaBraM,Balanced Accuracy,3407,83.08
+TUAB,LaBraM,Balanced Accuracy,3410,82.60
+TUAB,LaBraM,Balanced Accuracy,3413,83.12
+TUAB,LaBraM,Balanced Accuracy,3416,82.58
+TUAB,LaBraM,Balanced Accuracy,3419,81.42
+TUAB,LaBraM,Balanced Accuracy,3422,82.13
+TUAB,LaBraM,Balanced Accuracy,2024,81.46
+TUAB,LaBraM,Balanced Accuracy,2025,83.45
+TUAB,LaBraM,Balanced Accuracy,2026,83.34
+TUAB,LaBraM,Balanced Accuracy,2027,83.23
+TUAB,LaBraM,AUC-PR,3407,89.86
+TUAB,LaBraM,AUC-PR,3410,89.48
+TUAB,LaBraM,AUC-PR,3413,90.72
+TUAB,LaBraM,AUC-PR,3416,90.83
+TUAB,LaBraM,AUC-PR,3419,89.52
+TUAB,LaBraM,AUC-PR,3422,90.13
+TUAB,LaBraM,AUC-PR,2024,89.50
+TUAB,LaBraM,AUC-PR,2025,90.55
+TUAB,LaBraM,AUC-PR,2026,90.55
+TUAB,LaBraM,AUC-PR,2027,89.59
+TUAB,LaBraM,AUROC,3407,91.20
+TUAB,LaBraM,AUROC,3410,91.29
+TUAB,LaBraM,AUROC,3413,90.95
+TUAB,LaBraM,AUROC,3416,91.67
+TUAB,LaBraM,AUROC,3419,91.14
+TUAB,LaBraM,AUROC,3422,90.89
+TUAB,LaBraM,AUROC,2024,91.28
+TUAB,LaBraM,AUROC,2025,91.50
+TUAB,LaBraM,AUROC,2026,90.88
+TUAB,LaBraM,AUROC,2027,91.01
+TUAB,CBraMod,Balanced Accuracy,3407,85.05
+TUAB,CBraMod,Balanced Accuracy,3410,84.80
+TUAB,CBraMod,Balanced Accuracy,3413,84.66
+TUAB,CBraMod,Balanced Accuracy,3416,84.71
+TUAB,CBraMod,Balanced Accuracy,3419,84.43
+TUAB,CBraMod,Balanced Accuracy,3422,84.51
+TUAB,CBraMod,Balanced Accuracy,2024,84.59
+TUAB,CBraMod,Balanced Accuracy,2025,84.76
+TUAB,CBraMod,Balanced Accuracy,2026,84.51
+TUAB,CBraMod,Balanced Accuracy,2027,84.50
+TUAB,CBraMod,AUC-PR,3407,88.06
+TUAB,CBraMod,AUC-PR,3410,88.26
+TUAB,CBraMod,AUC-PR,3413,88.11
+TUAB,CBraMod,AUC-PR,3416,88.36
+TUAB,CBraMod,AUC-PR,3419,88.34
+TUAB,CBraMod,AUC-PR,3422,88.06
+TUAB,CBraMod,AUC-PR,2024,88.12
+TUAB,CBraMod,AUC-PR,2025,88.27
+TUAB,CBraMod,AUC-PR,2026,88.11
+TUAB,CBraMod,AUC-PR,2027,88.08
+TUAB,CBraMod,AUROC,3407,90.36
+TUAB,CBraMod,AUROC,3410,90.28
+TUAB,CBraMod,AUROC,3413,90.26
+TUAB,CBraMod,AUROC,3416,90.33
+TUAB,CBraMod,AUROC,3419,90.33
+TUAB,CBraMod,AUROC,3422,90.21
+TUAB,CBraMod,AUROC,2024,90.19
+TUAB,CBraMod,AUROC,2025,90.26
+TUAB,CBraMod,AUROC,2026,90.25
+TUAB,CBraMod,AUROC,2027,90.26
+TUAB,EpilepsyFM,Balanced Accuracy,3407,86.18
+TUAB,EpilepsyFM,Balanced Accuracy,3410,86.17
+TUAB,EpilepsyFM,Balanced Accuracy,3413,86.26
+TUAB,EpilepsyFM,Balanced Accuracy,3416,86.01
+TUAB,EpilepsyFM,Balanced Accuracy,3419,86.09
+TUAB,EpilepsyFM,Balanced Accuracy,3422,86.08
+TUAB,EpilepsyFM,Balanced Accuracy,2024,86.22
+TUAB,EpilepsyFM,Balanced Accuracy,2025,86.05
+TUAB,EpilepsyFM,Balanced Accuracy,2026,86.03
+TUAB,EpilepsyFM,Balanced Accuracy,2027,86.11
+TUAB,EpilepsyFM,AUC-PR,3407,91.21
+TUAB,EpilepsyFM,AUC-PR,3410,91.15
+TUAB,EpilepsyFM,AUC-PR,3413,91.13
+TUAB,EpilepsyFM,AUC-PR,3416,91.42
+TUAB,EpilepsyFM,AUC-PR,3419,91.22
+TUAB,EpilepsyFM,AUC-PR,3422,91.39
+TUAB,EpilepsyFM,AUC-PR,2024,91.26
+TUAB,EpilepsyFM,AUC-PR,2025,91.05
+TUAB,EpilepsyFM,AUC-PR,2026,91.45
+TUAB,EpilepsyFM,AUC-PR,2027,91.38
+TUAB,EpilepsyFM,AUROC,3407,93.98
+TUAB,EpilepsyFM,AUROC,3410,93.91
+TUAB,EpilepsyFM,AUROC,3413,93.77
+TUAB,EpilepsyFM,AUROC,3416,92.56
+TUAB,EpilepsyFM,AUROC,3419,93.12
+TUAB,EpilepsyFM,AUROC,3422,92.64
+TUAB,EpilepsyFM,AUROC,2024,92.97
+TUAB,EpilepsyFM,AUROC,2025,92.36
+TUAB,EpilepsyFM,AUROC,2026,92.93
+TUAB,EpilepsyFM,AUROC,2027,94.01
+TUAB,DB-EpiFM,Balanced Accuracy,3407,95.01
+TUAB,DB-EpiFM,Balanced Accuracy,3410,95.48
+TUAB,DB-EpiFM,Balanced Accuracy,3413,95.18
+TUAB,DB-EpiFM,Balanced Accuracy,3416,95.15
+TUAB,DB-EpiFM,Balanced Accuracy,3419,95.63
+TUAB,DB-EpiFM,Balanced Accuracy,3422,95.67
+TUAB,DB-EpiFM,Balanced Accuracy,2024,95.27
+TUAB,DB-EpiFM,Balanced Accuracy,2025,95.42
+TUAB,DB-EpiFM,Balanced Accuracy,2026,94.91
+TUAB,DB-EpiFM,Balanced Accuracy,2027,95.04
+TUAB,DB-EpiFM,AUC-PR,3407,98.01
+TUAB,DB-EpiFM,AUC-PR,3410,97.80
+TUAB,DB-EpiFM,AUC-PR,3413,97.78
+TUAB,DB-EpiFM,AUC-PR,3416,97.89
+TUAB,DB-EpiFM,AUC-PR,3419,97.52
+TUAB,DB-EpiFM,AUC-PR,3422,97.81
+TUAB,DB-EpiFM,AUC-PR,2024,97.76
+TUAB,DB-EpiFM,AUC-PR,2025,97.95
+TUAB,DB-EpiFM,AUC-PR,2026,97.58
+TUAB,DB-EpiFM,AUC-PR,2027,98.01
+TUAB,DB-EpiFM,AUROC,3407,97.90
+TUAB,DB-EpiFM,AUROC,3410,97.97
+TUAB,DB-EpiFM,AUROC,3413,98.22
+TUAB,DB-EpiFM,AUROC,3416,98.27
+TUAB,DB-EpiFM,AUROC,3419,98.00
+TUAB,DB-EpiFM,AUROC,3422,97.92
+TUAB,DB-EpiFM,AUROC,2024,98.40
+TUAB,DB-EpiFM,AUROC,2025,98.00
+TUAB,DB-EpiFM,AUROC,2026,98.22
+TUAB,DB-EpiFM,AUROC,2027,98.23
+CHB-MIT,EEGNet,Balanced Accuracy,3407,51.85
+CHB-MIT,EEGNet,Balanced Accuracy,3410,56.45
+CHB-MIT,EEGNet,Balanced Accuracy,3413,58.03
+CHB-MIT,EEGNet,Balanced Accuracy,3416,55.06
+CHB-MIT,EEGNet,Balanced Accuracy,3419,52.33
+CHB-MIT,EEGNet,Balanced Accuracy,3422,57.20
+CHB-MIT,EEGNet,Balanced Accuracy,2024,50.16
+CHB-MIT,EEGNet,Balanced Accuracy,2025,54.90
+CHB-MIT,EEGNet,Balanced Accuracy,2026,50.00
+CHB-MIT,EEGNet,Balanced Accuracy,2027,51.09
+CHB-MIT,EEGNet,Sensitivity,3407,46.55
+CHB-MIT,EEGNet,Sensitivity,3410,53.21
+CHB-MIT,EEGNet,Sensitivity,3413,55.75
+CHB-MIT,EEGNet,Sensitivity,3416,51.47
+CHB-MIT,EEGNet,Sensitivity,3419,48.91
+CHB-MIT,EEGNet,Sensitivity,3422,54.09
+CHB-MIT,EEGNet,Sensitivity,2024,45.22
+CHB-MIT,EEGNet,Sensitivity,2025,50.61
+CHB-MIT,EEGNet,Sensitivity,2026,44.80
+CHB-MIT,EEGNet,Sensitivity,2027,47.66
+CHB-MIT,EEGNet,Specificity,3407,57.15
+CHB-MIT,EEGNet,Specificity,3410,59.69
+CHB-MIT,EEGNet,Specificity,3413,60.30
+CHB-MIT,EEGNet,Specificity,3416,58.65
+CHB-MIT,EEGNet,Specificity,3419,55.75
+CHB-MIT,EEGNet,Specificity,3422,60.31
+CHB-MIT,EEGNet,Specificity,2024,55.10
+CHB-MIT,EEGNet,Specificity,2025,59.18
+CHB-MIT,EEGNet,Specificity,2026,55.19
+CHB-MIT,EEGNet,Specificity,2027,54.53
+CHB-MIT,ST-Transformer,Balanced Accuracy,3407,55.21
+CHB-MIT,ST-Transformer,Balanced Accuracy,3410,58.89
+CHB-MIT,ST-Transformer,Balanced Accuracy,3413,54.16
+CHB-MIT,ST-Transformer,Balanced Accuracy,3416,53.84
+CHB-MIT,ST-Transformer,Balanced Accuracy,3419,60.26
+CHB-MIT,ST-Transformer,Balanced Accuracy,3422,59.77
+CHB-MIT,ST-Transformer,Balanced Accuracy,2024,58.44
+CHB-MIT,ST-Transformer,Balanced Accuracy,2025,57.68
+CHB-MIT,ST-Transformer,Balanced Accuracy,2026,56.09
+CHB-MIT,ST-Transformer,Balanced Accuracy,2027,56.43
+CHB-MIT,ST-Transformer,Sensitivity,3407,61.51
+CHB-MIT,ST-Transformer,Sensitivity,3410,64.19
+CHB-MIT,ST-Transformer,Sensitivity,3413,59.78
+CHB-MIT,ST-Transformer,Sensitivity,3416,58.95
+CHB-MIT,ST-Transformer,Sensitivity,3419,66.52
+CHB-MIT,ST-Transformer,Sensitivity,3422,65.78
+CHB-MIT,ST-Transformer,Sensitivity,2024,63.49
+CHB-MIT,ST-Transformer,Sensitivity,2025,62.42
+CHB-MIT,ST-Transformer,Sensitivity,2026,60.10
+CHB-MIT,ST-Transformer,Sensitivity,2027,61.43
+CHB-MIT,ST-Transformer,Specificity,3407,48.90
+CHB-MIT,ST-Transformer,Specificity,3410,53.60
+CHB-MIT,ST-Transformer,Specificity,3413,48.54
+CHB-MIT,ST-Transformer,Specificity,3416,48.74
+CHB-MIT,ST-Transformer,Specificity,3419,53.99
+CHB-MIT,ST-Transformer,Specificity,3422,53.76
+CHB-MIT,ST-Transformer,Specificity,2024,53.38
+CHB-MIT,ST-Transformer,Specificity,2025,52.94
+CHB-MIT,ST-Transformer,Specificity,2026,52.08
+CHB-MIT,ST-Transformer,Specificity,2027,51.43
+CHB-MIT,BIOT,Balanced Accuracy,3407,64.51
+CHB-MIT,BIOT,Balanced Accuracy,3410,68.23
+CHB-MIT,BIOT,Balanced Accuracy,3413,62.18
+CHB-MIT,BIOT,Balanced Accuracy,3416,67.51
+CHB-MIT,BIOT,Balanced Accuracy,3419,65.90
+CHB-MIT,BIOT,Balanced Accuracy,3422,69.15
+CHB-MIT,BIOT,Balanced Accuracy,2024,63.20
+CHB-MIT,BIOT,Balanced Accuracy,2025,64.92
+CHB-MIT,BIOT,Balanced Accuracy,2026,70.47
+CHB-MIT,BIOT,Balanced Accuracy,2027,66.63
+CHB-MIT,BIOT,Sensitivity,3407,59.80
+CHB-MIT,BIOT,Sensitivity,3410,63.55
+CHB-MIT,BIOT,Sensitivity,3413,57.29
+CHB-MIT,BIOT,Sensitivity,3416,62.81
+CHB-MIT,BIOT,Sensitivity,3419,61.22
+CHB-MIT,BIOT,Sensitivity,3422,64.55
+CHB-MIT,BIOT,Sensitivity,2024,58.09
+CHB-MIT,BIOT,Sensitivity,2025,60.31
+CHB-MIT,BIOT,Sensitivity,2026,65.77
+CHB-MIT,BIOT,Sensitivity,2027,62.33
+CHB-MIT,BIOT,Specificity,3407,69.22
+CHB-MIT,BIOT,Specificity,3410,72.91
+CHB-MIT,BIOT,Specificity,3413,67.08
+CHB-MIT,BIOT,Specificity,3416,72.21
+CHB-MIT,BIOT,Specificity,3419,70.57
+CHB-MIT,BIOT,Specificity,3422,73.75
+CHB-MIT,BIOT,Specificity,2024,68.30
+CHB-MIT,BIOT,Specificity,2025,69.54
+CHB-MIT,BIOT,Specificity,2026,75.17
+CHB-MIT,BIOT,Specificity,2027,70.93
+CHB-MIT,EEGPT,Balanced Accuracy,3407,68.49
+CHB-MIT,EEGPT,Balanced Accuracy,3410,72.08
+CHB-MIT,EEGPT,Balanced Accuracy,3413,69.89
+CHB-MIT,EEGPT,Balanced Accuracy,3416,71.50
+CHB-MIT,EEGPT,Balanced Accuracy,3419,74.48
+CHB-MIT,EEGPT,Balanced Accuracy,3422,73.19
+CHB-MIT,EEGPT,Balanced Accuracy,2024,67.12
+CHB-MIT,EEGPT,Balanced Accuracy,2025,70.81
+CHB-MIT,EEGPT,Balanced Accuracy,2026,67.79
+CHB-MIT,EEGPT,Balanced Accuracy,2027,71.58
+CHB-MIT,EEGPT,Sensitivity,3407,58.21
+CHB-MIT,EEGPT,Sensitivity,3410,61.49
+CHB-MIT,EEGPT,Sensitivity,3413,59.06
+CHB-MIT,EEGPT,Sensitivity,3416,60.82
+CHB-MIT,EEGPT,Sensitivity,3419,64.09
+CHB-MIT,EEGPT,Sensitivity,3422,65.76
+CHB-MIT,EEGPT,Sensitivity,2024,56.90
+CHB-MIT,EEGPT,Sensitivity,2025,60.23
+CHB-MIT,EEGPT,Sensitivity,2026,57.48
+CHB-MIT,EEGPT,Sensitivity,2027,60.70
+CHB-MIT,EEGPT,Specificity,3407,78.77
+CHB-MIT,EEGPT,Specificity,3410,82.67
+CHB-MIT,EEGPT,Specificity,3413,80.73
+CHB-MIT,EEGPT,Specificity,3416,82.18
+CHB-MIT,EEGPT,Specificity,3419,84.88
+CHB-MIT,EEGPT,Specificity,3422,80.62
+CHB-MIT,EEGPT,Specificity,2024,77.34
+CHB-MIT,EEGPT,Specificity,2025,81.39
+CHB-MIT,EEGPT,Specificity,2026,78.11
+CHB-MIT,EEGPT,Specificity,2027,82.47
+CHB-MIT,LaBraM,Balanced Accuracy,3407,74.82
+CHB-MIT,LaBraM,Balanced Accuracy,3410,77.50
+CHB-MIT,LaBraM,Balanced Accuracy,3413,74.17
+CHB-MIT,LaBraM,Balanced Accuracy,3416,77.11
+CHB-MIT,LaBraM,Balanced Accuracy,3419,79.08
+CHB-MIT,LaBraM,Balanced Accuracy,3422,78.22
+CHB-MIT,LaBraM,Balanced Accuracy,2024,73.78
+CHB-MIT,LaBraM,Balanced Accuracy,2025,76.50
+CHB-MIT,LaBraM,Balanced Accuracy,2026,75.88
+CHB-MIT,LaBraM,Balanced Accuracy,2027,77.02
+CHB-MIT,LaBraM,Sensitivity,3407,68.51
+CHB-MIT,LaBraM,Sensitivity,3410,71.21
+CHB-MIT,LaBraM,Sensitivity,3413,67.76
+CHB-MIT,LaBraM,Sensitivity,3416,70.52
+CHB-MIT,LaBraM,Sensitivity,3419,73.46
+CHB-MIT,LaBraM,Sensitivity,3422,72.81
+CHB-MIT,LaBraM,Sensitivity,2024,67.07
+CHB-MIT,LaBraM,Sensitivity,2025,70.20
+CHB-MIT,LaBraM,Sensitivity,2026,69.09
+CHB-MIT,LaBraM,Sensitivity,2027,70.31
+CHB-MIT,LaBraM,Specificity,3407,81.14
+CHB-MIT,LaBraM,Specificity,3410,83.78
+CHB-MIT,LaBraM,Specificity,3413,80.58
+CHB-MIT,LaBraM,Specificity,3416,83.69
+CHB-MIT,LaBraM,Specificity,3419,84.71
+CHB-MIT,LaBraM,Specificity,3422,83.62
+CHB-MIT,LaBraM,Specificity,2024,80.50
+CHB-MIT,LaBraM,Specificity,2025,82.81
+CHB-MIT,LaBraM,Specificity,2026,82.66
+CHB-MIT,LaBraM,Specificity,2027,83.74
+CHB-MIT,CBraMod,Balanced Accuracy,3407,79.18
+CHB-MIT,CBraMod,Balanced Accuracy,3410,80.52
+CHB-MIT,CBraMod,Balanced Accuracy,3413,77.50
+CHB-MIT,CBraMod,Balanced Accuracy,3416,80.10
+CHB-MIT,CBraMod,Balanced Accuracy,3419,78.19
+CHB-MIT,CBraMod,Balanced Accuracy,3422,81.19
+CHB-MIT,CBraMod,Balanced Accuracy,2024,77.10
+CHB-MIT,CBraMod,Balanced Accuracy,2025,81.26
+CHB-MIT,CBraMod,Balanced Accuracy,2026,82.51
+CHB-MIT,CBraMod,Balanced Accuracy,2027,79.89
+CHB-MIT,CBraMod,Sensitivity,3407,76.09
+CHB-MIT,CBraMod,Sensitivity,3410,78.22
+CHB-MIT,CBraMod,Sensitivity,3413,74.83
+CHB-MIT,CBraMod,Sensitivity,3416,77.54
+CHB-MIT,CBraMod,Sensitivity,3419,75.49
+CHB-MIT,CBraMod,Sensitivity,3422,79.79
+CHB-MIT,CBraMod,Sensitivity,2024,74.14
+CHB-MIT,CBraMod,Sensitivity,2025,77.15
+CHB-MIT,CBraMod,Sensitivity,2026,80.49
+CHB-MIT,CBraMod,Sensitivity,2027,77.27
+CHB-MIT,CBraMod,Specificity,3407,82.28
+CHB-MIT,CBraMod,Specificity,3410,82.82
+CHB-MIT,CBraMod,Specificity,3413,80.17
+CHB-MIT,CBraMod,Specificity,3416,82.66
+CHB-MIT,CBraMod,Specificity,3419,80.89
+CHB-MIT,CBraMod,Specificity,3422,82.59
+CHB-MIT,CBraMod,Specificity,2024,80.06
+CHB-MIT,CBraMod,Specificity,2025,85.36
+CHB-MIT,CBraMod,Specificity,2026,84.53
+CHB-MIT,CBraMod,Specificity,2027,82.52
+CHB-MIT,EpilepsyFM,Balanced Accuracy,3407,81.48
+CHB-MIT,EpilepsyFM,Balanced Accuracy,3410,83.81
+CHB-MIT,EpilepsyFM,Balanced Accuracy,3413,80.87
+CHB-MIT,EpilepsyFM,Balanced Accuracy,3416,80.49
+CHB-MIT,EpilepsyFM,Balanced Accuracy,3419,82.08
+CHB-MIT,EpilepsyFM,Balanced Accuracy,3422,84.54
+CHB-MIT,EpilepsyFM,Balanced Accuracy,2024,82.20
+CHB-MIT,EpilepsyFM,Balanced Accuracy,2025,82.77
+CHB-MIT,EpilepsyFM,Balanced Accuracy,2026,85.20
+CHB-MIT,EpilepsyFM,Balanced Accuracy,2027,83.25
+CHB-MIT,EpilepsyFM,Sensitivity,3407,79.16
+CHB-MIT,EpilepsyFM,Sensitivity,3410,82.49
+CHB-MIT,EpilepsyFM,Sensitivity,3413,78.47
+CHB-MIT,EpilepsyFM,Sensitivity,3416,78.08
+CHB-MIT,EpilepsyFM,Sensitivity,3419,80.10
+CHB-MIT,EpilepsyFM,Sensitivity,3422,83.84
+CHB-MIT,EpilepsyFM,Sensitivity,2024,84.34
+CHB-MIT,EpilepsyFM,Sensitivity,2025,81.17
+CHB-MIT,EpilepsyFM,Sensitivity,2026,84.54
+CHB-MIT,EpilepsyFM,Sensitivity,2027,81.85
+CHB-MIT,EpilepsyFM,Specificity,3407,83.80
+CHB-MIT,EpilepsyFM,Specificity,3410,85.12
+CHB-MIT,EpilepsyFM,Specificity,3413,83.27
+CHB-MIT,EpilepsyFM,Specificity,3416,82.89
+CHB-MIT,EpilepsyFM,Specificity,3419,84.07
+CHB-MIT,EpilepsyFM,Specificity,3422,85.23
+CHB-MIT,EpilepsyFM,Specificity,2024,80.06
+CHB-MIT,EpilepsyFM,Specificity,2025,84.37
+CHB-MIT,EpilepsyFM,Specificity,2026,85.87
+CHB-MIT,EpilepsyFM,Specificity,2027,84.65
+CHB-MIT,DB-EpiFM,Balanced Accuracy,3407,87.46
+CHB-MIT,DB-EpiFM,Balanced Accuracy,3410,86.79
+CHB-MIT,DB-EpiFM,Balanced Accuracy,3413,82.90
+CHB-MIT,DB-EpiFM,Balanced Accuracy,3416,86.20
+CHB-MIT,DB-EpiFM,Balanced Accuracy,3419,84.48
+CHB-MIT,DB-EpiFM,Balanced Accuracy,3422,83.53
+CHB-MIT,DB-EpiFM,Balanced Accuracy,2024,82.06
+CHB-MIT,DB-EpiFM,Balanced Accuracy,2025,85.80
+CHB-MIT,DB-EpiFM,Balanced Accuracy,2026,88.19
+CHB-MIT,DB-EpiFM,Balanced Accuracy,2027,84.68
+CHB-MIT,DB-EpiFM,Sensitivity,3407,89.16
+CHB-MIT,DB-EpiFM,Sensitivity,3410,88.50
+CHB-MIT,DB-EpiFM,Sensitivity,3413,84.14
+CHB-MIT,DB-EpiFM,Sensitivity,3416,87.82
+CHB-MIT,DB-EpiFM,Sensitivity,3419,85.88
+CHB-MIT,DB-EpiFM,Sensitivity,3422,84.81
+CHB-MIT,DB-EpiFM,Sensitivity,2024,83.46
+CHB-MIT,DB-EpiFM,Sensitivity,2025,87.12
+CHB-MIT,DB-EpiFM,Sensitivity,2026,90.51
+CHB-MIT,DB-EpiFM,Sensitivity,2027,87.19
+CHB-MIT,DB-EpiFM,Specificity,3407,85.76
+CHB-MIT,DB-EpiFM,Specificity,3410,85.08
+CHB-MIT,DB-EpiFM,Specificity,3413,81.66
+CHB-MIT,DB-EpiFM,Specificity,3416,84.57
+CHB-MIT,DB-EpiFM,Specificity,3419,83.08
+CHB-MIT,DB-EpiFM,Specificity,3422,82.25
+CHB-MIT,DB-EpiFM,Specificity,2024,80.66
+CHB-MIT,DB-EpiFM,Specificity,2025,84.49
+CHB-MIT,DB-EpiFM,Specificity,2026,85.88
+CHB-MIT,DB-EpiFM,Specificity,2027,82.17
+TUEV,EEGNet,Balanced Accuracy,3407,39.15
+TUEV,EEGNet,Balanced Accuracy,3410,37.95
+TUEV,EEGNet,Balanced Accuracy,3413,39.85
+TUEV,EEGNet,Balanced Accuracy,3416,38.67
+TUEV,EEGNet,Balanced Accuracy,3419,38.07
+TUEV,EEGNet,Balanced Accuracy,3422,40.43
+TUEV,EEGNet,Balanced Accuracy,2024,39.75
+TUEV,EEGNet,Balanced Accuracy,2025,38.64
+TUEV,EEGNet,Balanced Accuracy,2026,37.12
+TUEV,EEGNet,Balanced Accuracy,2027,38.66
+TUEV,EEGNet,Cohen's Kappa,3407,35.29
+TUEV,EEGNet,Cohen's Kappa,3410,34.90
+TUEV,EEGNet,Cohen's Kappa,3413,33.50
+TUEV,EEGNet,Cohen's Kappa,3416,36.37
+TUEV,EEGNet,Cohen's Kappa,3419,35.86
+TUEV,EEGNet,Cohen's Kappa,3422,35.22
+TUEV,EEGNet,Cohen's Kappa,2024,36.71
+TUEV,EEGNet,Cohen's Kappa,2025,35.38
+TUEV,EEGNet,Cohen's Kappa,2026,35.94
+TUEV,EEGNet,Cohen's Kappa,2027,35.03
+TUEV,EEGNet,Weighted F1,3407,66.37
+TUEV,EEGNet,Weighted F1,3410,66.07
+TUEV,EEGNet,Weighted F1,3413,66.19
+TUEV,EEGNet,Weighted F1,3416,64.81
+TUEV,EEGNet,Weighted F1,3419,66.70
+TUEV,EEGNet,Weighted F1,3422,66.22
+TUEV,EEGNet,Weighted F1,2024,65.02
+TUEV,EEGNet,Weighted F1,2025,65.53
+TUEV,EEGNet,Weighted F1,2026,64.68
+TUEV,EEGNet,Weighted F1,2027,64.14
+TUEV,ST-Transformer,Balanced Accuracy,3407,39.87
+TUEV,ST-Transformer,Balanced Accuracy,3410,42.60
+TUEV,ST-Transformer,Balanced Accuracy,3413,39.29
+TUEV,ST-Transformer,Balanced Accuracy,3416,42.29
+TUEV,ST-Transformer,Balanced Accuracy,3419,39.41
+TUEV,ST-Transformer,Balanced Accuracy,3422,40.51
+TUEV,ST-Transformer,Balanced Accuracy,2024,38.47
+TUEV,ST-Transformer,Balanced Accuracy,2025,39.50
+TUEV,ST-Transformer,Balanced Accuracy,2026,39.51
+TUEV,ST-Transformer,Balanced Accuracy,2027,39.98
+TUEV,ST-Transformer,Cohen's Kappa,3407,39.57
+TUEV,ST-Transformer,Cohen's Kappa,3410,36.96
+TUEV,ST-Transformer,Cohen's Kappa,3413,38.13
+TUEV,ST-Transformer,Cohen's Kappa,3416,34.45
+TUEV,ST-Transformer,Cohen's Kappa,3419,36.21
+TUEV,ST-Transformer,Cohen's Kappa,3422,34.43
+TUEV,ST-Transformer,Cohen's Kappa,2024,36.75
+TUEV,ST-Transformer,Cohen's Kappa,2025,38.19
+TUEV,ST-Transformer,Cohen's Kappa,2026,36.92
+TUEV,ST-Transformer,Cohen's Kappa,2027,38.66
+TUEV,ST-Transformer,Weighted F1,3407,66.82
+TUEV,ST-Transformer,Weighted F1,3410,68.81
+TUEV,ST-Transformer,Weighted F1,3413,69.19
+TUEV,ST-Transformer,Weighted F1,3416,66.95
+TUEV,ST-Transformer,Weighted F1,3419,68.33
+TUEV,ST-Transformer,Weighted F1,3422,67.07
+TUEV,ST-Transformer,Weighted F1,2024,68.18
+TUEV,ST-Transformer,Weighted F1,2025,66.20
+TUEV,ST-Transformer,Weighted F1,2026,67.51
+TUEV,ST-Transformer,Weighted F1,2027,69.21
+TUEV,BIOT,Balanced Accuracy,3407,63.37
+TUEV,BIOT,Balanced Accuracy,3410,64.65
+TUEV,BIOT,Balanced Accuracy,3413,63.68
+TUEV,BIOT,Balanced Accuracy,3416,63.91
+TUEV,BIOT,Balanced Accuracy,3419,63.97
+TUEV,BIOT,Balanced Accuracy,3422,64.45
+TUEV,BIOT,Balanced Accuracy,2024,63.85
+TUEV,BIOT,Balanced Accuracy,2025,64.22
+TUEV,BIOT,Balanced Accuracy,2026,64.46
+TUEV,BIOT,Balanced Accuracy,2027,64.50
+TUEV,BIOT,Cohen's Kappa,3407,62.04
+TUEV,BIOT,Cohen's Kappa,3410,61.72
+TUEV,BIOT,Cohen's Kappa,3413,61.68
+TUEV,BIOT,Cohen's Kappa,3416,61.89
+TUEV,BIOT,Cohen's Kappa,3419,63.22
+TUEV,BIOT,Cohen's Kappa,3422,61.98
+TUEV,BIOT,Cohen's Kappa,2024,62.23
+TUEV,BIOT,Cohen's Kappa,2025,62.59
+TUEV,BIOT,Cohen's Kappa,2026,63.29
+TUEV,BIOT,Cohen's Kappa,2027,62.03
+TUEV,BIOT,Weighted F1,3407,82.27
+TUEV,BIOT,Weighted F1,3410,83.20
+TUEV,BIOT,Weighted F1,3413,83.53
+TUEV,BIOT,Weighted F1,3416,82.63
+TUEV,BIOT,Weighted F1,3419,83.02
+TUEV,BIOT,Weighted F1,3422,82.90
+TUEV,BIOT,Weighted F1,2024,83.11
+TUEV,BIOT,Weighted F1,2025,81.83
+TUEV,BIOT,Weighted F1,2026,83.28
+TUEV,BIOT,Weighted F1,2027,83.49
+TUEV,EEGPT,Balanced Accuracy,3407,65.61
+TUEV,EEGPT,Balanced Accuracy,3410,66.19
+TUEV,EEGPT,Balanced Accuracy,3413,66.53
+TUEV,EEGPT,Balanced Accuracy,3416,65.84
+TUEV,EEGPT,Balanced Accuracy,3419,66.89
+TUEV,EEGPT,Balanced Accuracy,3422,67.25
+TUEV,EEGPT,Balanced Accuracy,2024,66.20
+TUEV,EEGPT,Balanced Accuracy,2025,67.32
+TUEV,EEGPT,Balanced Accuracy,2026,66.38
+TUEV,EEGPT,Balanced Accuracy,2027,67.35
+TUEV,EEGPT,Cohen's Kappa,3407,64.98
+TUEV,EEGPT,Cohen's Kappa,3410,64.51
+TUEV,EEGPT,Cohen's Kappa,3413,63.38
+TUEV,EEGPT,Cohen's Kappa,3416,63.90
+TUEV,EEGPT,Cohen's Kappa,3419,64.64
+TUEV,EEGPT,Cohen's Kappa,3422,64.28
+TUEV,EEGPT,Cohen's Kappa,2024,64.98
+TUEV,EEGPT,Cohen's Kappa,2025,64.97
+TUEV,EEGPT,Cohen's Kappa,2026,65.06
+TUEV,EEGPT,Cohen's Kappa,2027,64.84
+TUEV,EEGPT,Weighted F1,3407,84.04
+TUEV,EEGPT,Weighted F1,3410,84.08
+TUEV,EEGPT,Weighted F1,3413,84.38
+TUEV,EEGPT,Weighted F1,3416,84.53
+TUEV,EEGPT,Weighted F1,3419,83.79
+TUEV,EEGPT,Weighted F1,3422,84.25
+TUEV,EEGPT,Weighted F1,2024,83.09
+TUEV,EEGPT,Weighted F1,2025,84.10
+TUEV,EEGPT,Weighted F1,2026,83.44
+TUEV,EEGPT,Weighted F1,2027,84.34
+TUEV,LaBraM,Balanced Accuracy,3407,62.79
+TUEV,LaBraM,Balanced Accuracy,3410,62.62
+TUEV,LaBraM,Balanced Accuracy,3413,63.17
+TUEV,LaBraM,Balanced Accuracy,3416,63.03
+TUEV,LaBraM,Balanced Accuracy,3419,62.48
+TUEV,LaBraM,Balanced Accuracy,3422,61.92
+TUEV,LaBraM,Balanced Accuracy,2024,62.56
+TUEV,LaBraM,Balanced Accuracy,2025,62.64
+TUEV,LaBraM,Balanced Accuracy,2026,62.31
+TUEV,LaBraM,Balanced Accuracy,2027,63.74
+TUEV,LaBraM,Cohen's Kappa,3407,61.39
+TUEV,LaBraM,Cohen's Kappa,3410,61.97
+TUEV,LaBraM,Cohen's Kappa,3413,61.22
+TUEV,LaBraM,Cohen's Kappa,3416,61.27
+TUEV,LaBraM,Cohen's Kappa,3419,61.12
+TUEV,LaBraM,Cohen's Kappa,3422,62.13
+TUEV,LaBraM,Cohen's Kappa,2024,62.02
+TUEV,LaBraM,Cohen's Kappa,2025,60.20
+TUEV,LaBraM,Cohen's Kappa,2026,60.65
+TUEV,LaBraM,Cohen's Kappa,2027,61.33
+TUEV,LaBraM,Weighted F1,3407,81.21
+TUEV,LaBraM,Weighted F1,3410,80.78
+TUEV,LaBraM,Weighted F1,3413,82.51
+TUEV,LaBraM,Weighted F1,3416,81.01
+TUEV,LaBraM,Weighted F1,3419,80.75
+TUEV,LaBraM,Weighted F1,3422,81.09
+TUEV,LaBraM,Weighted F1,2024,80.72
+TUEV,LaBraM,Weighted F1,2025,80.74
+TUEV,LaBraM,Weighted F1,2026,81.65
+TUEV,LaBraM,Weighted F1,2027,80.32
+TUEV,CBraMod,Balanced Accuracy,3407,67.20
+TUEV,CBraMod,Balanced Accuracy,3410,67.13
+TUEV,CBraMod,Balanced Accuracy,3413,67.28
+TUEV,CBraMod,Balanced Accuracy,3416,67.31
+TUEV,CBraMod,Balanced Accuracy,3419,67.10
+TUEV,CBraMod,Balanced Accuracy,3422,67.21
+TUEV,CBraMod,Balanced Accuracy,2024,67.27
+TUEV,CBraMod,Balanced Accuracy,2025,67.27
+TUEV,CBraMod,Balanced Accuracy,2026,67.12
+TUEV,CBraMod,Balanced Accuracy,2027,67.48
+TUEV,CBraMod,Cohen's Kappa,3407,65.06
+TUEV,CBraMod,Cohen's Kappa,3410,65.14
+TUEV,CBraMod,Cohen's Kappa,3413,65.06
+TUEV,CBraMod,Cohen's Kappa,3416,65.29
+TUEV,CBraMod,Cohen's Kappa,3419,65.21
+TUEV,CBraMod,Cohen's Kappa,3422,64.74
+TUEV,CBraMod,Cohen's Kappa,2024,65.27
+TUEV,CBraMod,Cohen's Kappa,2025,65.34
+TUEV,CBraMod,Cohen's Kappa,2026,65.27
+TUEV,CBraMod,Cohen's Kappa,2027,65.21
+TUEV,CBraMod,Weighted F1,3407,84.39
+TUEV,CBraMod,Weighted F1,3410,84.68
+TUEV,CBraMod,Weighted F1,3413,83.96
+TUEV,CBraMod,Weighted F1,3416,84.21
+TUEV,CBraMod,Weighted F1,3419,85.51
+TUEV,CBraMod,Weighted F1,3422,85.23
+TUEV,CBraMod,Weighted F1,2024,84.86
+TUEV,CBraMod,Weighted F1,2025,84.66
+TUEV,CBraMod,Weighted F1,2026,84.18
+TUEV,CBraMod,Weighted F1,2027,84.17
+TUEV,EpilepsyFM,Balanced Accuracy,3407,70.59
+TUEV,EpilepsyFM,Balanced Accuracy,3410,70.35
+TUEV,EpilepsyFM,Balanced Accuracy,3413,70.30
+TUEV,EpilepsyFM,Balanced Accuracy,3416,70.37
+TUEV,EpilepsyFM,Balanced Accuracy,3419,70.35
+TUEV,EpilepsyFM,Balanced Accuracy,3422,70.22
+TUEV,EpilepsyFM,Balanced Accuracy,2024,70.35
+TUEV,EpilepsyFM,Balanced Accuracy,2025,70.28
+TUEV,EpilepsyFM,Balanced Accuracy,2026,70.47
+TUEV,EpilepsyFM,Balanced Accuracy,2027,70.31
+TUEV,EpilepsyFM,Cohen's Kappa,3407,66.31
+TUEV,EpilepsyFM,Cohen's Kappa,3410,66.31
+TUEV,EpilepsyFM,Cohen's Kappa,3413,66.30
+TUEV,EpilepsyFM,Cohen's Kappa,3416,66.02
+TUEV,EpilepsyFM,Cohen's Kappa,3419,65.94
+TUEV,EpilepsyFM,Cohen's Kappa,3422,66.31
+TUEV,EpilepsyFM,Cohen's Kappa,2024,66.22
+TUEV,EpilepsyFM,Cohen's Kappa,2025,66.25
+TUEV,EpilepsyFM,Cohen's Kappa,2026,66.21
+TUEV,EpilepsyFM,Cohen's Kappa,2027,66.19
+TUEV,EpilepsyFM,Weighted F1,3407,84.25
+TUEV,EpilepsyFM,Weighted F1,3410,85.57
+TUEV,EpilepsyFM,Weighted F1,3413,85.78
+TUEV,EpilepsyFM,Weighted F1,3416,85.97
+TUEV,EpilepsyFM,Weighted F1,3419,85.91
+TUEV,EpilepsyFM,Weighted F1,3422,85.28
+TUEV,EpilepsyFM,Weighted F1,2024,84.39
+TUEV,EpilepsyFM,Weighted F1,2025,84.56
+TUEV,EpilepsyFM,Weighted F1,2026,84.84
+TUEV,EpilepsyFM,Weighted F1,2027,85.90
+TUEV,DB-EpiFM,Balanced Accuracy,3407,74.58
+TUEV,DB-EpiFM,Balanced Accuracy,3410,74.48
+TUEV,DB-EpiFM,Balanced Accuracy,3413,74.42
+TUEV,DB-EpiFM,Balanced Accuracy,3416,74.49
+TUEV,DB-EpiFM,Balanced Accuracy,3419,74.43
+TUEV,DB-EpiFM,Balanced Accuracy,3422,74.56
+TUEV,DB-EpiFM,Balanced Accuracy,2024,74.50
+TUEV,DB-EpiFM,Balanced Accuracy,2025,74.34
+TUEV,DB-EpiFM,Balanced Accuracy,2026,74.54
+TUEV,DB-EpiFM,Balanced Accuracy,2027,74.49
+TUEV,DB-EpiFM,Cohen's Kappa,3407,69.45
+TUEV,DB-EpiFM,Cohen's Kappa,3410,69.62
+TUEV,DB-EpiFM,Cohen's Kappa,3413,70.43
+TUEV,DB-EpiFM,Cohen's Kappa,3416,70.02
+TUEV,DB-EpiFM,Cohen's Kappa,3419,69.89
+TUEV,DB-EpiFM,Cohen's Kappa,3422,69.14
+TUEV,DB-EpiFM,Cohen's Kappa,2024,69.89
+TUEV,DB-EpiFM,Cohen's Kappa,2025,70.67
+TUEV,DB-EpiFM,Cohen's Kappa,2026,69.24
+TUEV,DB-EpiFM,Cohen's Kappa,2027,70.00
+TUEV,DB-EpiFM,Weighted F1,3407,84.08
+TUEV,DB-EpiFM,Weighted F1,3410,84.68
+TUEV,DB-EpiFM,Weighted F1,3413,86.89
+TUEV,DB-EpiFM,Weighted F1,3416,85.03
+TUEV,DB-EpiFM,Weighted F1,3419,85.04
+TUEV,DB-EpiFM,Weighted F1,3422,86.20
+TUEV,DB-EpiFM,Weighted F1,2024,85.93
+TUEV,DB-EpiFM,Weighted F1,2025,86.56
+TUEV,DB-EpiFM,Weighted F1,2026,87.43
+TUEV,DB-EpiFM,Weighted F1,2027,85.53

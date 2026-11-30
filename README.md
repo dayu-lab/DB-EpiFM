@@ -631,9 +631,9 @@ supplementary/data_leakage_audit/
 The anonymized, seed-level scores for all eight methods, three datasets, and
 three reported metrics per dataset are in
 [`seed_level_scores.csv`](supplementary/statistical_analysis/seed_level_scores.csv)
-(720 rows). Each row
-identifies a dataset, model, metric, seed, and score. All scores in this CSV
-are percentages; the original TUAB fractional scores were multiplied by 100.
+(720 rows). This file displays each score to two decimal places, matching the
+results workbook display. Each row identifies a dataset, model, metric, seed,
+and score. Scores are in percent.
 The seed labels are shared across methods and are used to form paired
 comparisons. CHB-MIT scores represent complete five-fold, patient-level runs,
 not individual folds. No raw EEG recordings or patient identifiers are included.
@@ -652,7 +652,11 @@ python -m pip install numpy pandas scipy
 python supplementary/statistical_analysis/compute_statistics.py
 ```
 
-By default, the script reads the CSV next to it and writes
+By default, the script reads
+[`seed_level_scores_full_precision.csv`](supplementary/statistical_analysis/seed_level_scores_full_precision.csv),
+which preserves the underlying values used for statistical calculations.
+Using the two-decimal display CSV as input can change the last reported
+decimal of some summaries and confidence intervals. The script writes
 `model_mean_sd.csv`, `all_pairwise_comparisons.csv`,
 `table7_comparisons.csv`, and `analysis_metadata.json` under
 `supplementary/statistical_analysis/analysis_outputs/`. The latter directory

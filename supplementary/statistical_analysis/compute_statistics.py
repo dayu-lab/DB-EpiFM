@@ -259,7 +259,7 @@ def run_analysis(data: pd.DataFrame, seeds: list[str], resamples: int,
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     analysis_dir = Path(__file__).resolve().parent
-    parser.add_argument("--input", type=Path, default=analysis_dir / "seed_level_scores.csv",
+    parser.add_argument("--input", type=Path, default=analysis_dir / "seed_level_scores_full_precision.csv",
                         help="Long CSV or 13/14-column wide XLSX of measured seed-level scores")
     parser.add_argument("--output-dir", type=Path, default=analysis_dir / "analysis_outputs")
     parser.add_argument("--csv-unit", choices=("percent", "fraction"), default="percent",
