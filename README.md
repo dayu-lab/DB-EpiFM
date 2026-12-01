@@ -17,7 +17,7 @@ seizure detection on CHB-MIT, and epileptiform event classification on TUEV.*
 
 ## Model Overview
 
-[Detailed pretraining architecture](assets/db-epifm-pretraining.png)
+[![DB-EpiFM architecture showing the temporal-spatial and spectral-spatial branches, their masked reconstruction objectives, and cross-branch alignment](assets/db-epifm-pretraining.png)](assets/db-epifm-pretraining.png)
 
 ### Temporal-spatial branch
 
