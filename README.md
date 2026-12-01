@@ -1,20 +1,23 @@
 # DB-EpiFM
 
-Official implementation of **DB-EpiFM: A Dual-Branch Foundation Model for Epilepsy-related EEG Representation Learning**.
+**A Dual-Branch Foundation Model for Epilepsy-related EEG Representation Learning**
 
-DB-EpiFM is an epilepsy-oriented EEG foundation model that learns complementary representations through two parallel branches:
+This repository contains the official implementation of DB-EpiFM. The model
+jointly learns waveform and frequency-band representations through a
+temporal-spatial branch and a spectral-spatial branch. It is pretrained on
+TUEP and TUSZ using self-supervised learning and evaluated on three downstream
+EEG classification tasks.
 
-- a **temporal-spatial (TS) branch** for waveform morphology, temporal evolution, and inter-channel dependencies;
-- a **spectral-spatial (SS) branch** for explicit channel-band representation learning;
-- branch-specific masked reconstruction objectives;
-- a cross-branch representation alignment objective;
-- residual fusion of the two pretrained representations for downstream EEG classification.
+[Model overview](#model-overview) · [Pretrained checkpoint](#pretrained-weights) · [Setup](#environment) · [Fine-tuning](#fine-tuning) · [Reproducibility](#reproducibility)
 
-The current implementation supports self-supervised pretraining on **TUEP + TUSZ** and downstream evaluation on **TUAB**, **CHB-MIT**, and **TUEV**.
+![DB-EpiFM overview showing joint pretraining of two EEG branches and transfer to three downstream classification tasks](assets/db-epifm-overview.png)
 
----
+*DB-EpiFM uses the pretrained representations for abnormal EEG detection on TUAB,
+seizure detection on CHB-MIT, and epileptiform event classification on TUEV.*
 
 ## Model Overview
+
+[Detailed pretraining architecture](assets/db-epifm-pretraining.png)
 
 ### Temporal-spatial branch
 
@@ -38,9 +41,9 @@ Each channel-band token is constructed from absolute and relative band-power inf
 
 DB-EpiFM is optimized with two masked reconstruction losses and a cross-branch alignment loss:
 
-\[
-L = L_{ts} + L_{ss} + \lambda_{align}L_{align}.
-\]
+$$
+L = L_{ts} + L_{ss} + \lambda_{\mathrm{align}} L_{\mathrm{align}}.
+$$
 
 The main experiments use:
 
@@ -86,13 +89,14 @@ The spectral-spatial representation is first averaged across the frequency-band 
 
 ```text
 DB-EpiFM/
+├── assets/                         # Model figures for this README
 ├── datasets/                       # PyTorch datasets and data loaders
 ├── models/                         # DB-EpiFM backbone and downstream models
 ├── processing/                     # Dataset preprocessing scripts
 ├── supplementary/
 │   ├── data_leakage_audit/         # Patient-level leakage-audit materials
 │   └── statistical_analysis/      # Ten-run scores and manuscript statistics
-├── tool/                           # Evaluation and analysis utilities
+├── splits/                         # Fixed patient-level fold definitions
 ├── utils/                          # Shared utility functions
 ├── pretrain_main.py                # Pretraining entry point
 ├── pretrain_trainer.py             # Pretraining loop
@@ -138,7 +142,7 @@ Install the main runtime and preprocessing dependencies:
 pip install lmdb mne pyEDFlib numpy scipy scikit-learn einops tqdm pandas matplotlib
 ```
 
-See `ENVIRONMENT.md` for the reported software and hardware environment.
+See [ENVIRONMENT.md](ENVIRONMENT.md) for the reported software and hardware environment.
 
 ---
 
@@ -308,17 +312,7 @@ Boolean arguments accept `true/false`, `yes/no`, `on/off`, or `1/0`.
 
 ## Pretrained Weights
 
-The DB-EpiFM pretrained checkpoint is available from Hugging Face:
-
-```text
-https://huggingface.co/dayu-lab/DB-EpiFM
-```
-
-Checkpoint file:
-
-```text
-DB-EpiFM_pretrain.pth
-```
+Download `DB-EpiFM_pretrain.pth` from [Hugging Face](https://huggingface.co/dayu-lab/DB-EpiFM).
 
 For the default fine-tuning configuration, place the checkpoint at:
 
@@ -644,19 +638,17 @@ method. They supersede the previous export, which showed systematic increases
 across the listed seeds and did not reproduce the previously reported summary
 statistics. The CSV contains run-level scores.
 
-From the repository root, install the analysis dependencies and reproduce the
-statistical outputs with:
+To compute the statistics from the public two-decimal scores, run the
+following commands from the repository root.
 
 ```bash
 python -m pip install numpy pandas scipy
-python supplementary/statistical_analysis/compute_statistics.py
+python supplementary/statistical_analysis/compute_statistics.py \
+    --input supplementary/statistical_analysis/seed_level_scores.csv
 ```
 
-By default, the script reads
-[`seed_level_scores_full_precision.csv`](supplementary/statistical_analysis/seed_level_scores_full_precision.csv),
-which preserves the underlying values used for statistical calculations.
-Using the two-decimal display CSV as input can change the last reported
-decimal of some summaries and confidence intervals. The script writes
+Calculations based on these rounded scores may differ in the last reported
+decimal from calculations based on unrounded scores. The script writes
 `model_mean_sd.csv`, `all_pairwise_comparisons.csv`,
 `table7_comparisons.csv`, and `analysis_metadata.json` under
 `supplementary/statistical_analysis/analysis_outputs/`. The latter directory
@@ -674,11 +666,8 @@ score for each dataset/metric; the all-pairwise file contains every comparison.
 All differences and interval bounds are in percentage points. Input scores are
 never modified to match manuscript values.
 
-For the computational environment, see:
-
-```text
-ENVIRONMENT.md
-```
+See the [computational environment](ENVIRONMENT.md) and
+[reproducibility change log](REPRODUCIBILITY_CHANGES.md).
 
 ---
 
@@ -732,4 +721,4 @@ Pretrained weights are distributed separately through the DB-EpiFM Hugging Face 
 
 ## Contact
 
-For questions about the code, preprocessing pipeline, or reproducibility, please open an issue in this GitHub repository.
+For questions about the code, preprocessing pipeline, or reproducibility, please [open a GitHub issue](https://github.com/dayu-lab/DB-EpiFM/issues).
