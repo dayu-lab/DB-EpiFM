@@ -584,90 +584,103 @@ python finetune_main.py \
     --multi_lr true
 ```
 
-The random seed can be controlled with:
+### Random seeds
 
-```bash
---seed <seed>
+The main comparisons use the same ten seeds for all eight methods. Pass
+`--seed 3407`, for example, to run fine-tuning with the first seed listed below.
+
+```text
+3407, 3410, 3413, 3416, 3419, 3422, 2024, 2025, 2026, 2027
 ```
 
-The main comparative experiments in the manuscript were evaluated over ten
-independent runs using the same set of random seeds across methods. For
-CHB-MIT, each of these runs contains all five patient-level folds, and the
-reported mean and standard deviation are calculated over the ten run-level
-results.
+For CHB-MIT, one run covers all five [patient-level folds](splits/chbmit_patient_5fold.json).
+For each metric, the five held-out fold scores are averaged to produce one
+score per seed. The analysis then calculates the mean and sample standard
+deviation across the ten seed-level scores.
 
 ---
 
 ## Reproducibility
 
-This repository provides:
-
-- model source code;
-- preprocessing scripts;
-- pretraining and fine-tuning scripts;
-- software and hardware environment information;
-- patient-independent downstream splitting procedures;
-- patient-level pretraining/downstream leakage-audit materials;
-- ten-run seed-level results and statistical-analysis code;
-- sanitized audit manifests;
-- pretrained DB-EpiFM weights.
-
+The repository provides the DB-EpiFM [implementation](models/),
+[preprocessing scripts](processing/), [pretraining](pretrain_main.py) and
+[fine-tuning](finetune_main.py) code, [pretrained weights](#pretrained-weights),
+[environment details](ENVIRONMENT.md), [split definitions](splits/), and
+[patient-level leakage checks and audit manifests](supplementary/data_leakage_audit/).
 Original EEG recordings are not redistributed.
-
-For the patient-level leakage audit, see:
-
-```text
-supplementary/data_leakage_audit/
-```
 
 ### Main-experiment statistical analysis
 
-The anonymized, seed-level scores for all eight methods, three datasets, and
-three reported metrics per dataset are in
-[`seed_level_scores.csv`](supplementary/statistical_analysis/seed_level_scores.csv)
-(720 rows). This file displays each score to two decimal places, matching the
-results workbook display. Each row identifies a dataset, model, metric, seed,
-and score. Scores are in percent.
-The seed labels are shared across methods and are used to form paired
-comparisons. CHB-MIT scores represent complete five-fold, patient-level runs,
-not individual folds. No raw EEG recordings or patient identifiers are included.
+Use the [analysis script](supplementary/statistical_analysis/compute_statistics.py)
+to recalculate summary statistics, confidence intervals, and statistical tests
+from the public [seed-level scores](supplementary/statistical_analysis/seed_level_scores.csv).
+This calculation starts from the reported scores and runs on a CPU without
+the EEG datasets or model weights.
 
-**Results correction (November 2026).** The CHB-MIT and TUEV entries are
-from experiments conducted during manuscript revision, with ten seeds per
-method. They supersede the previous export, which showed systematic increases
-across the listed seeds and did not reproduce the previously reported summary
-statistics. The CSV contains run-level scores.
+**Updated experimental results (November 2026).** The previous CHB-MIT and
+TUEV export showed a recurring pattern of increases across seeds and did
+not reproduce the reported summary statistics. During manuscript revision,
+we repeated the comparisons on both datasets and updated the scores and
+statistical analyses. The current CSV supersedes that export.
 
-To compute the statistics from the public two-decimal scores, run the
-following commands from the repository root.
+The CSV contains 720 rows covering eight methods, three datasets, three
+metrics per dataset, and [ten seeds](#random-seeds). Each row identifies the
+dataset, model, metric, seed, and score. Scores are percentages reported to
+two decimal places. Rounding the inputs can affect the last digit of a
+statistic compared with a calculation using unrounded scores.
+
+#### Run the analysis
+
+From the repository root, install the statistical dependencies and run the
+script with its default input, `seed_level_scores.csv`.
 
 ```bash
 python -m pip install numpy pandas scipy
-python supplementary/statistical_analysis/compute_statistics.py \
-    --input supplementary/statistical_analysis/seed_level_scores.csv
+python supplementary/statistical_analysis/compute_statistics.py
 ```
 
-Calculations based on these rounded scores may differ in the last reported
-decimal from calculations based on unrounded scores. The script writes
-`model_mean_sd.csv`, `all_pairwise_comparisons.csv`,
-`table7_comparisons.csv`, and `analysis_metadata.json` under
-`supplementary/statistical_analysis/analysis_outputs/`. The latter directory
-is ignored by Git. To analyze a different input, pass `--input` and
-`--output-dir`; an XLSX input also requires `openpyxl`.
+To specify an input file and a separate output directory, use the following
+command. An XLSX input also requires `openpyxl`.
 
-The script computes mean and sample standard deviation over ten runs, a
-Friedman omnibus test with Kendall's W, exact two-sided Wilcoxon signed-rank
-tests by full sign enumeration (including tied absolute differences), and
-Holm adjustment across the seven DB-EpiFM-versus-baseline comparisons for each
-dataset/metric. It computes 95% BCa confidence intervals for within-seed
-paired mean differences using 10,000 bootstrap resamples and a fixed random
-seed (20261006). `table7_comparisons.csv` retains the best baseline by mean
-score for each dataset/metric; the all-pairwise file contains every comparison.
-All differences and interval bounds are in percentage points. Input scores are
-never modified to match manuscript values.
+```bash
+python supplementary/statistical_analysis/compute_statistics.py --input supplementary/statistical_analysis/seed_level_scores.csv --output-dir ./analysis_results
+```
 
-See the [computational environment](ENVIRONMENT.md) and
-[reproducibility change log](REPRODUCIBILITY_CHANGES.md).
+#### Guide to the manuscript
+
+By default, the script writes its results to
+`supplementary/statistical_analysis/analysis_outputs/`. The table below
+maps the manuscript to the relevant source files and generated outputs.
+
+| Manuscript | What to check | Source or generated output |
+|---|---|---|
+| Section 3.2.3 | Metric definitions and statistical methods | [Metric calculations](finetune_evaluator.py) and [statistical analysis](supplementary/statistical_analysis/compute_statistics.py) |
+| Table 4 and Section 3.4 | CHB-MIT means and sample standard deviations | `model_mean_sd.csv`, filtered to `CHB-MIT` |
+| Table 5 | TUEV class counts after event-level deduplication | [Class distribution](#tuev-three-class-preprocessing) and [preprocessing script](processing/processing_tuev_3class.py) |
+| Table 6 and Section 3.5 | TUEV means and sample standard deviations | `model_mean_sd.csv`, filtered to `TUEV` |
+| Table 7 and Sections 3.4–3.6 | Paired differences, 95% intervals, adjusted p-values, and rank-biserial correlations against the strongest baseline | `table7_comparisons.csv` |
+| Section 3.6 | Friedman tests, Kendall’s W, and all seven baseline comparisons per metric | `all_pairwise_comparisons.csv` |
+
+The output directory also contains a copy of the analysis input and
+`analysis_metadata.json`, which records the input checksum, software
+versions, and analysis settings.
+
+#### Statistical methods
+
+The script pairs scores by seed. For each dataset and metric, it runs a
+Friedman test across the eight methods and reports Kendall’s W. It uses
+exact two-sided Wilcoxon signed-rank tests with full sign enumeration,
+including tied absolute differences, and applies the Holm correction
+across the seven DB-EpiFM versus baseline comparisons.
+
+For Table 7, the script selects the baseline with the highest mean score
+for each dataset and metric. It reports the mean within-seed difference
+(DB-EpiFM minus baseline) and its 95% BCa bootstrap interval in percentage
+points. The bootstrap uses 10,000 resamples with a fixed seed of
+`20261006`. Input scores are never modified to match manuscript values.
+
+See the [reproducibility change log](REPRODUCIBILITY_CHANGES.md) for
+additional implementation details.
 
 ---
 
