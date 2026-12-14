@@ -617,11 +617,6 @@ from the public [seed-level scores](supplementary/statistical_analysis/seed_leve
 This calculation starts from the reported scores and runs on a CPU without
 the EEG datasets or model weights.
 
-**Updated experimental results (November 2026).** The previous CHB-MIT and
-TUEV export showed a recurring pattern of increases across seeds and did
-not reproduce the reported summary statistics. During manuscript revision,
-we repeated the comparisons on both datasets and updated the scores and
-statistical analyses. The current CSV supersedes that export.
 
 The CSV contains 720 rows covering eight methods, three datasets, three
 metrics per dataset, and [ten seeds](#random-seeds). Each row identifies the
