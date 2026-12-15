@@ -12,6 +12,7 @@ import hashlib
 import json
 import sys
 import warnings
+from decimal import Decimal, ROUND_HALF_UP
 from itertools import product
 from pathlib import Path
 from statistics import NormalDist
@@ -34,6 +35,17 @@ BASELINES = (
 TARGET = "DB-EpiFM"
 MODELS = (*BASELINES, TARGET)
 NORMAL = NormalDist()
+
+
+def displayed_mean_pp(values: np.ndarray) -> Decimal:
+    """Round the mean as in the manuscript, preserving decimal ties in the CSV."""
+    total = sum((Decimal(str(float(v))) for v in values), Decimal("0"))
+    return (total / Decimal(len(values))).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+
+def table7_delta_pp(target: np.ndarray, baseline: np.ndarray) -> float:
+    """Subtract displayed means for Table 7 only, without rounding the test inputs."""
+    return float(displayed_mean_pp(target) - displayed_mean_pp(baseline))
 
 
 def canonical_model(value: object) -> str:
@@ -236,7 +248,9 @@ def run_analysis(data: pd.DataFrame, seeds: list[str], resamples: int,
                 correlation = float(np.corrcoef(scores[TARGET], scores[baseline])[0, 1])
                 comparisons.append({
                     "dataset": dataset, "metric": metric, "baseline": baseline,
-                    "delta_pp": float(d.mean()), "ci_low_pp": ci_low,
+                    "delta_pp": float(d.mean()),
+                    "delta_table_pp": table7_delta_pp(scores[TARGET], scores[baseline]),
+                    "ci_low_pp": ci_low,
                     "ci_high_pp": ci_high, "p_exact": test["p_exact"],
                     "rrb": test["rrb"], "w_plus": test["w_plus"],
                     "w_minus": test["w_minus"], "n_nonzero": test["n_nonzero"],
@@ -295,6 +309,13 @@ def main() -> None:
         "scipy_version": scipy.__version__,
         "seed_order": seeds, "model_order": list(MODELS),
         "score_unit_in_outputs": "percentage points",
+        "table7_delta_definition": (
+            "delta_table_pp is the DB-EpiFM mean minus the baseline mean after "
+            "rounding each mean to two decimals with ROUND_HALF_UP. "
+            "delta_pp is the mean of the paired seed-level differences. "
+            "The BCa interval and Wilcoxon test use the paired differences "
+            "without further rounding."
+        ),
         "bootstrap_resamples": args.resamples, "bootstrap_rng_seed": args.bootstrap_seed,
         "exact_test": "two-sided, 2*min(tails), full sign enumeration, average ranks, Wilcox zeros",
         "multiple_testing": "Holm adjustment over seven DB-EpiFM versus baseline comparisons per dataset-metric",
@@ -305,9 +326,10 @@ def main() -> None:
     )
     for mismatch in mismatches:
         warnings.warn("XLSX Mean cell ignored: " + mismatch, stacklevel=1)
-    print(table7[["dataset", "metric", "baseline", "delta_pp", "ci_low_pp",
-                  "ci_high_pp", "p_holm", "rrb", "seed_score_correlation"]]
-          .to_string(index=False, float_format=lambda value: f"{value:.6f}"))
+    print(table7[["dataset", "metric", "baseline", "delta_table_pp", "delta_pp",
+                  "ci_low_pp", "ci_high_pp", "p_holm", "rrb", "seed_score_correlation"]]
+          .to_string(index=False, formatters={"delta_table_pp": "{:.2f}".format},
+                     float_format=lambda value: f"{value:.6f}"))
     print(f"\nWrote analysis to {args.output_dir}")
     print(f"XLSX Mean-cell mismatches: {len(mismatches)}")
 

@@ -621,8 +621,7 @@ the EEG datasets or model weights.
 The CSV contains 720 rows covering eight methods, three datasets, three
 metrics per dataset, and [ten seeds](#random-seeds). Each row identifies the
 dataset, model, metric, seed, and score. Scores are percentages reported to
-two decimal places. Rounding the inputs can affect the last digit of a
-statistic compared with a calculation using unrounded scores.
+two decimal places.
 
 #### Run the analysis
 
@@ -653,7 +652,7 @@ maps the manuscript to the relevant source files and generated outputs.
 | Table 4 and Section 3.4 | CHB-MIT means and sample standard deviations | `model_mean_sd.csv`, filtered to `CHB-MIT` |
 | Table 5 | TUEV class counts after event-level deduplication | [Class distribution](#tuev-three-class-preprocessing) and [preprocessing script](processing/processing_tuev_3class.py) |
 | Table 6 and Section 3.5 | TUEV means and sample standard deviations | `model_mean_sd.csv`, filtered to `TUEV` |
-| Table 7 and Sections 3.4–3.6 | Paired differences, 95% intervals, adjusted p-values, and rank-biserial correlations against the strongest baseline | `table7_comparisons.csv` |
+| Table 7 and Sections 3.4–3.6 | Reported Δ (`delta_table_pp`), paired mean differences (`delta_pp`), 95% intervals, adjusted p-values, and rank-biserial correlations against the strongest baseline | `table7_comparisons.csv` |
 | Section 3.6 | Friedman tests, Kendall’s W, and all seven baseline comparisons per metric | `all_pairwise_comparisons.csv` |
 
 The output directory also contains a copy of the analysis input and
@@ -668,10 +667,23 @@ exact two-sided Wilcoxon signed-rank tests with full sign enumeration,
 including tied absolute differences, and applies the Holm correction
 across the seven DB-EpiFM versus baseline comparisons.
 
-For Table 7, the script selects the baseline with the highest mean score
-for each dataset and metric. It reports the mean within-seed difference
-(DB-EpiFM minus baseline) and its 95% BCa bootstrap interval in percentage
-points. The bootstrap uses 10,000 resamples with a fixed seed of
+For each dataset and metric, the script selects the baseline with the
+highest mean score. Both comparison CSVs report two differences in
+percentage points (DB-EpiFM minus baseline).
+
+- **`delta_table_pp`** reproduces Δ in Table 7. The script rounds each
+  model's mean to two decimal places using `ROUND_HALF_UP`, as displayed
+  in Tables 3, 4, and 6, then subtracts the baseline mean from the
+  DB-EpiFM mean.
+- **`delta_pp`** is the mean of the paired differences across seeds,
+  computed before rounding either model's mean.
+
+For example, CHB-MIT sensitivity gives 86.86 − 81.40 = 5.46 for
+`delta_table_pp` and 86.859 − 81.404 = 5.455 for `delta_pp`.
+
+The Wilcoxon test, rank-biserial correlation, and 95% BCa interval for
+the mean difference use the paired seed-level differences without further
+rounding. The bootstrap uses 10,000 resamples with a fixed seed of
 `20261006`. Input scores are never modified to match manuscript values.
 
 See the [reproducibility change log](REPRODUCIBILITY_CHANGES.md) for
