@@ -652,7 +652,7 @@ maps the manuscript to the relevant source files and generated outputs.
 | Table 4 and Section 3.4 | CHB-MIT means and sample standard deviations | `model_mean_sd.csv`, filtered to `CHB-MIT` |
 | Table 5 | TUEV class counts after event-level deduplication | [Class distribution](#tuev-three-class-preprocessing) and [preprocessing script](processing/processing_tuev_3class.py) |
 | Table 6 and Section 3.5 | TUEV means and sample standard deviations | `model_mean_sd.csv`, filtered to `TUEV` |
-| Table 7 and Sections 3.4–3.6 | Reported Δ (`delta_table_pp`), paired mean differences (`delta_pp`), 95% intervals, adjusted p-values, and rank-biserial correlations against the strongest baseline | `table7_comparisons.csv` |
+| Table 7 and Sections 3.4–3.6 | Reported Δ (`delta_table_pp`), 95% intervals, adjusted p-values, and rank-biserial correlations against the strongest baseline | `table7_comparisons.csv` |
 | Section 3.6 | Friedman tests, Kendall’s W, and all seven baseline comparisons per metric | `all_pairwise_comparisons.csv` |
 
 The output directory also contains a copy of the analysis input and
@@ -668,18 +668,10 @@ including tied absolute differences, and applies the Holm correction
 across the seven DB-EpiFM versus baseline comparisons.
 
 For each dataset and metric, the script selects the baseline with the
-highest mean score. Both comparison CSVs report two differences in
-percentage points (DB-EpiFM minus baseline).
-
-- **`delta_table_pp`** reproduces Δ in Table 7. The script rounds each
-  model's mean to two decimal places using `ROUND_HALF_UP`, as displayed
-  in Tables 3, 4, and 6, then subtracts the baseline mean from the
-  DB-EpiFM mean.
-- **`delta_pp`** is the mean of the paired differences across seeds,
-  computed before rounding either model's mean.
-
-For example, CHB-MIT sensitivity gives 86.86 − 81.40 = 5.46 for
-`delta_table_pp` and 86.859 − 81.404 = 5.455 for `delta_pp`.
+highest mean score. Table 7 reports Δ in percentage points. The script
+rounds each model's mean to two decimal places using `ROUND_HALF_UP`,
+as shown in Tables 3, 4, and 6, then subtracts the strongest baseline's
+displayed mean from DB-EpiFM's displayed mean.
 
 The Wilcoxon test, rank-biserial correlation, and 95% BCa interval for
 the mean difference use the paired seed-level differences without further
